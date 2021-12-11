@@ -2,9 +2,9 @@
 Funktionen können Übergabewerte erwarten. 
 Die Anzahl dieser Parameter muss beim Aufruf identisch sein.
 
-`func name(param1, param2, ...) {`
+> `func name(param1, param2, ...) {`
 
-`}`
+> `}`
 
 Funktionen können Rückgabetypen vordefinieren.
 So muss die Funktion einen Wert dieses Typen zurückgeben.
