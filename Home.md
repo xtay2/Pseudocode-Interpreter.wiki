@@ -1,0 +1,7 @@
+Pseudocode 
+
+
+* [Main](https://github.com/xtay2/Pseudocode-II/wiki/Main)
+* [Functions](https://github.com/xtay2/Pseudocode-II/wiki/Functions)
+* [Arrays](https://github.com/xtay2/Pseudocode-II/wiki/Arrays)
+* [Operators](https://github.com/xtay2/Pseudocode-II/wiki/Operators)
