@@ -1,1 +1,1 @@
-Eines Tages werd ich hier alles erklären.
+This wiki will contain all the information.
