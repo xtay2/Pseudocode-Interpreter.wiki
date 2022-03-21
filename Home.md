@@ -1,1 +1,1 @@
-This wiki will contain all the information.
+Visit the official wiki at https://wiki.pseudocode.site!
